@@ -1,0 +1,50 @@
+Package: com.binglan.snapframe
+Name: SnapFrame Lite
+Section: Tweaks
+Maintainer: 冰蓝
+Author: 冰蓝
+Description: 全局水印纯净无授权版本
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 2376
+Filename: debs/全局水印Lite-RootHide.deb
+Size: 465540
+MD5sum: 441518bae2f9f726ca022933c014c58b
+SHA1: 40ee08c65878a95e9de4f800c02d8bfafe32eb57
+SHA256: 11e7c865d10991f04caba84f003a29768732916d120233130224c3de804d7de6
+
+Package: com.binglan.snapframe
+Name: SnapFrame Lite
+Section: Tweaks
+Maintainer: 冰蓝
+Author: 冰蓝
+Description: 全局水印纯净无授权版本
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 2392
+Filename: debs/全局水印Lite-RootLess.deb
+Size: 464276
+MD5sum: 0ef104dd58ed2180c6c4488cbf8d2186
+SHA1: 3dd2b6c7826e1e5437a3fd4c86aea4e04c0c20d4
+SHA256: 9d98dbb5f5a847a58c165ddc7039d62ba3cf98ef9f451ba7d494f3cadfaa684c
+
+Package: com.trollopenjb.patched.roothide
+Name: open
+Version: 2.0.3+back5.touchgate2.10
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Maintainer: 小菜 <xiaocai@local>
+Author: 小菜 / 挂机模块 Minis
+Description: TrollOpenJB touch repair for RootHide.
+Recommends: mobilesubstrate | ellekit | libhooker, preferenceloader
+Installed-Size: 2400
+Filename: debs/open_2.0.3_touchgate2.10_barhit_roothide(1).deb
+Size: 837528
+MD5sum: c7fe44409eb9cca46ead0c5a684c05db
+SHA1: 2217de21a20a6b3fbe4928f78f56b3a68f612105
+SHA256: 67f2713fa9a86aead7198791f08a8a10cf608bf15ee0daab56e6d2fbe5852b0c
+
