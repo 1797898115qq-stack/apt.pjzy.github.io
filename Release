@@ -1,20 +1,16 @@
-Origin: Axs Repo
-Label: Axs Repo
+Origin: 
+Label: 
 Suite: stable
 Version: 1.0
-Codename: axs
-Architectures: iphoneos-arm64 iphoneos-arm64e iphoneos-arm
+Codename: ios
+Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: 自用插件分享，有问题请卸载！！！
-Date: Thu, 10 Dec 2026 03:14:20 +0800
-NotAutomatic: No
-
+Description: 
+Support: https://1797898115qq-stack.github.io/apt.pjzy.github.io/
+Icon: https://1797898115qq-stack.github.io/apt.pjzy.github.io/CydiaIcon.png
 MD5Sum:
- 701fe4b87547903cd326f9beb24e5fb6 1645 Packages
- 7b1d75dea93acfe0bd02ee1a1c977818 831 Packages.gz
-SHA1:
- b9bb6052ca5ea6909f97c3a00c07726785896cb6 1645 Packages
- 49668782e09d02bdbb114ff90eb9a153911bd6a3 831 Packages.gz
+ e12e6fe740fe0d282e05fa455b1f650c  8245830 Packages
+ a122436388b2123028db40e26c974e52  2117675 Packages.gz
 SHA256:
- d857de910c6d0948de5b0115a31f2599a573cbfbfe9e82ee151de63ab0b98152 1645 Packages
- 1d8eb9eb8344bd6e4187c7bcb7d6d7682c5be9be5b7cbb2bd69f98fbde00b8f8 831 Packages.gz
+ 7b958d0390b29b75d0466ec662dbc2bbedc2329c50cac679e1da8cf62371964f  8245830 Packages
+ f4ea8d073a129954066674afcfaaf42d103c464f0ac0b00b6efc5f25b684cc4f  2117675 Packages.gz
