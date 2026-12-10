@@ -1,16 +1,20 @@
-Origin: 
-Label: 
+Origin: 破解专用源
+Label: 破解专用源
 Suite: stable
 Version: 1.0
-Codename: ios
-Architectures: iphoneos-arm64 iphoneos-arm64e
+Codename: pjzy
+Architectures: iphoneos-arm64 iphoneos-arm64e iphoneos-arm
 Components: main
-Description: 
-Support: https://1797898115qq-stack.github.io/apt.pjzy.github.io/
-Icon: https://1797898115qq-stack.github.io/apt.pjzy.github.io/CydiaIcon.png
+Description: 自用插件分享，有问题请卸载！！！
+Date: Fri, 11 Dec 2026 03:41:44 +0800
+NotAutomatic: No
+
 MD5Sum:
- f8d14ee4ffa0cd79d588f2690cda81d7  8247631 Packages
- f463ad396af8badb24163adfa544053a  2118157 Packages.gz
+ aac0b1fa5e1311f8c91b6d9af9fe5c62 351765 Packages
+ bbb15de9ff8a9cebf78a5f63bffde0ab 98987 Packages.gz
+SHA1:
+ a63b40009887e1ed32eede349afbd6cfe654e609 351765 Packages
+ 799c96d7bc1c29762829a71c0cc12744b57d3440 98987 Packages.gz
 SHA256:
- a0fce864eeb9946101003839b6365b57768e49bb433deb68b9d35462c00cbcce  8247631 Packages
- cc6f169cdc65451334966ef9765c8dfc1399d3685ad8bf10204db0aa48fca6a2  2118157 Packages.gz
+ 494220f080c496a569d5520551f73b3f8676346617126c0a4ff296589b4d908c 351765 Packages
+ ceb866b4c67d2f911acd9d5038a9ae0a3eaddf762af5fc6e79f9f112d1edc892 98987 Packages.gz
