@@ -26636,46 +26636,6 @@ Name: Smootheaders11 简体中文包
 Author: Sandy0
 Sponsor: Sandy0
 
-Package: com.axs.snapbackup
-Architecture: iphoneos-arm64
-Version: 3.8.3
-Section: Tweaks
-Maintainer: kanuo
-Installed-Size: 648
-Depends: firmware (>= 15.0), mobilesubstrate, apt, dpkg, coreutils, sed
-Filename: debs/SnapBackup å¤ä»½æ¢å¤&æ¸çå·¥å·-3.8.3-iphoneos-arm64.deb
-Size: 1074984
-MD5sum: 0bffd2860077b11fdcd31986ddb54856
-SHA1: a42d8bebdce34fe566c03a99312fa1b294195bdd
-SHA256: fcb3587b1a009b2442606c6e59d1cbf7adcab1d6df8c3099abdda9edd9d8d051
-SHA512: 766f34b2e41ce3b1c56316ec3f1408ba12246c3d33e461241e7b25f322b8bdd4f011b564acd346e555643630ae15355d68e9bbace510c2271fa2b07584485e44
-Description: 全能越狱备份恢复与系统垃圾缓存清理工具，支持 Rootless + RootHide（隐根）。 轻量、现代化的越狱管理工具，集插件备份、配置恢复、批量安装与深度垃圾缓存清理于一体，解决重装系统、重新越狱、插件迁移及设备存储空间管理等问题。 
- * 【核心功能】 
- * 一、插件备份与恢复
- * 1. 一键备份已安装插件，现场重新打包 DEB，同时保存软件源、依赖及插件偏好配置。
- * 2. 支持轻量清单备份、完整离线备份、选择性备份及仅配置备份。
- * 3. 自动识别带设置界面的插件，统一归档插件、依赖、配置文件及相关目录。
- * 4. 支持多选恢复、批量安装本地 DEB，自动加入 Sileo 原生安装队列。
- * 5. 插件安装与配置恢复独立操作，支持跳过已安装插件、配置覆盖前备份及恢复日志。
- * 6. 记录SHA-256、文件权限、所有者及包元数据，辅助校验备份完整性。
- * 二、深度垃圾缓存清理
- * 1. 全盘扫描应用缓存、系统公共缓存、临时文件、日志及其他可清理数据。
- * 2. 自动统计垃圾文件数量与占用空间，按应用及文件类型分类展示。
- * 3. 支持逐项勾选、全选、全不选，清理前显示预计释放的存储空间。
- * 4. 提供文件路径查看及目录定位，方便检查缓存来源与具体内容。
- * 5. 对系统资源、系统诊断数据等敏感项目进行独立标记，默认不自动勾选，需手动确认后清理。
- * 6. 支持选择性删除，避免误删重要系统资源及应用数据。
- * 【操作说明】
- * 1. 备份：主页 → 一键备份 → 选择备份模式 → 等待完成。
- * 2. 恢复配置：主页 → 恢复配置 → 选择备份包。
- * 3. 恢复插件：主页 → 恢复插件 → 选择备份包 → Sileo 确认安装。
- * 4. 垃圾清理：主页→清理垃圾缓存→扫描→勾选项目→确认删除。
- * 备份目录：/var/mobile/Documents/SnapBackup/ 后台不常驻运行，仅在用户主动打开时执行，不增加后台常驻功耗。
-Name: SnapBackup 备份恢复&清理工具
-Author: kanuo
-Icon: https://axs66.github.io/pro/icon/snapbackup.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapbackup/js.json
-
 Package: com.daodao.snapper2
 Architecture: iphoneos-arm64
 Version: 2.7.0
@@ -58368,31 +58328,6 @@ SileoDepiction: https://lubenjian88.github.io/7513/depictions/com.cracklock.7513
 Icon: https://lubenjian88.github.io/7513/depictions/com.cracklock.7513/icon.png
 
 Package: com.crassna.appcardlite
-Architecture: iphoneos-arm64e
-Version: 3.3.3-END
-Section: Tweaks
-Maintainer: Crassna
-Installed-Size: 1948
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 15.0)
-Filename: debs/com.crassna.appcardlite-3.3.3-END-roothide.deb
-Size: 400912
-MD5sum: 84761667a155b65329a5968e91931d1c
-SHA1: be812582ec5158ec90325ddd506a67bf3ed30353
-SHA256: 9c729ec21ec85d1e471e46ef601cceb33ed80871033d8ac443e1df4cdddae4da
-SHA512: dab2d2e5874faf0fc5dd69afd02c97d9ce468a1f591747b5a01c10c126b353608084ca9ea3869cc96347b0000cfe4554c58d5a9301bdf7b38fa0958dcb576a06
-Description: Jailbrea!分屏
-  * 首次使用：从左至右或从右至左划出圆盘并拖动至边缘进入插件设置页面。当圆盘中心由X变成★代表验证通过。点击★进入app选择页面，将用户或系统应用选至收藏即可在圆环中添加。圆环内app可小窗存在亦可挂机存在。
-  * 手势：快切可呼出关闭所有小窗或挂机app，拖动可呼出圆盘。
-  * 圆盘：左右呼出滑至圆盘中心可悬停并选定app以显示小窗，选定app并滑出圆环外以切至大屏。（彩蛋老式拨号电话：双指旋转可放大增加圆环显示app数量，缩小圆环或调整app在圆环内位置）。
-  * 小窗：小横条上滑关闭当前小窗，小横条快速下滑可切至大屏，单击小横条可切至挂机模式。拖动边缘移动位置，长按边缘上下滑动放大缩小，单击边缘置顶小窗。
-  * 挂机：单击图标显示小窗，长按图标关闭当前app。
-  * 特色功能：通知激活小窗，窗口自适应大小，横竖屏裁切画面，小窗主动避让主视图键盘等等。
-Name: App Lecard
-Author: Crassna
-icon: https://huayuarc.github.io/icon/appcardlite.jpg
-
-Package: com.crassna.appcardlite
 Architecture: iphoneos-arm64
 Version: 3.3.3-END
 Section: Tweaks
@@ -71914,45 +71849,6 @@ Description: Description: Tap a notification with two fingers to copy its text. 
 Name: NotiCopy15
 Author: iCraze
 icon: https://huayuarc.github.io/icon/noticopy15.jpg
-
-Package: com.icraze.smallboards
-Architecture: iphoneos-arm64e
-Version: 1.1
-Section: Tweaks
-Maintainer: iCraze
-Installed-Size: 152
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate
-Conflicts: com.icraze.smallboard
-Filename: debs/com.icraze.smallboards-1.1-roothide.deb
-Size: 3892
-MD5sum: e20936c2c95fae41f4abe3a52402165e
-SHA1: a6bdc35833310c77abdd003ba9c1adf9670a6315
-SHA256: 2afd76e2edb6f9cef32c712485607e2dc9b902ea6bbf300c021375bee4619409
-SHA512: c0772d5e54c7e2a180698a5da18ba29bbb2b1360177d2c6cfdae7db075f13090cf812e5e9af2fd044edfd0f7e31dee33658213c946eb07b3a2d922473eb5838e
-Description: 缩小键盘与底部的间隙，无设置项，安装注销生效。
-Name: SmallBoard 键盘下沉
-Author: iCraze
-icon: https://huayuarc.github.io/icon/smallboards.jpg
-
-Package: com.icraze.smallboards
-Architecture: iphoneos-arm64
-Version: 1.1
-Section: Tweaks
-Maintainer: iCraze
-Installed-Size: 152
-Depends: mobilesubstrate
-Conflicts: com.icraze.smallboard
-Filename: debs/com.icraze.smallboards-1.1-rootless.deb
-Size: 3688
-MD5sum: d54972f089de6a829717df167c94ca24
-SHA1: 53ca2a96d00f473297c0eb8f0ad4af488eaf1aa3
-SHA256: 9d0563361d57738c896c811a700122e65f26092c68bd1c290d1e54ddc4076703
-SHA512: f171c14c68c8674e514537141026df1e944a457b6d251f6b29eeab9a075a7667ff1d4496884d75b508059a8fd53bdff82f973c7d42a6508ea1020b5b23919877
-Description: 缩小键盘与底部的间隙，无设置项，安装注销生效。
-Name: SmallBoard 键盘下沉
-Author: iCraze
-icon: https://huayuarc.github.io/icon/smallboards.jpg
 
 Package: com.icraze.smallboards
 Architecture: iphoneos-arm64
@@ -92710,31 +92606,6 @@ Name: 电池耗电分析
 Author: yzdmm2024
 
 Package: com.ntm.notifymanager
-Architecture: iphoneos-arm64
-Version: 2.3.38
-Section: Tweaks
-Maintainer: yzdmm2024
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/com.ntm.notifymanager-2.3.38-rootless.deb
-Size: 118180
-MD5sum: b18290f8447dd713dfa82fd591b9aa8b
-SHA1: 01337079e46d5fa7964b15f24cbd69a6225cdb42
-SHA256: 791fcc65bc6e862d633a3164539ef54c4d57c2d8fd2a57cafdfc8ca73e51d2e0
-SHA512: 1b8c5291d8cec8aa85bda7a42d33bcab5f9a7e22a6997a8357ac3003f215df8c31f4ae8ab92826670a129c396857d11691597882f8ab97c8a6caeed339d609d7
-Description: 通知管理：注入SpringBoard拦截通知展示，按分类(用户/巨魔/系统)管理每个App通知与网络。总开关+锁定屏幕/通知中心/横幅/声音/标记子开关，增强功能：仅隐藏角标、隐藏预览、后台自动断网、关键词过滤、应用分组、模式快照、筛选；网络策略(打开wifi/流量/wifi+流量/断网)同步系统蜂窝设置，支持搜索、批量控制、单应用重置、配置导入导出、邮件反馈；新增自动授权通知权限（抹除/还原设置后，按插件配置静默授权，打开App不再弹"想给你发送通知"）；2.3.15 断网增强：新增进程级拦截(connectx/connect/sendto/sendmsg)，断网后 WiFi 与蜂窝流量同时切断，iOS 15/16/17 通用；2.3.16 断网修复：注入范围扩到所有 App 进程(UIApplication)，解决第三方 App 未注入导致断网不生效的问题（隐根环境需在 Bootstrap 的 App List 里为目标 App 开启注入）；2.3.17 断网修复：修正 PSAppDataUsagePolicyCache 在新系统的框架路径(SettingsCellular.framework)，并补上 CommCenter 写入签名权限，面板「断网」现在能真正把系统「允许App使用数据」设为「关闭」(WiFi+蜂窝同时切断)；2.3.18 断网修复：改用系统设置页的真实写入路径(policiesFor: → setCellular:/setWifi: → setPolicies:completion:)，此前调用的 setUsagePoliciesForBundle:cellular:wifi: 与 CoreTelephony 写入接口在 iOS 15/16/17 上均不存在，导致策略写入一直是空操作、系统设置里看不到「关闭」；2.3.19 弹窗修复：面板设为「断网」的 App，启动时不再弹国行机「允许"XX"使用无线数据」选择框——hook SpringBoard 的网络类启动弹窗评估器(SBApplicationLaunchAlertEvaluatorForNetworkBasedAlertItems -shouldShowLaunchAlertForApplication:)与展示入口(SBApplicationLaunchAlertService -showLaunchAlertOfType:forApplication:)，对断网 App 直接不展示，避免用户误点弹窗把权限改回允许导致与面板设置不一致；2.3.20 弹窗修复：开启「后台断网」的 App 回前台时也不再弹国行机「允许"XX"使用无线数据」选择框——弹窗拦截条件补上后台断网判断（NTM_netRead==1 或 NTM_bgNetOn 均拦截），并把回前台时的网络策略恢复提前到系统弹窗评估之前（hook_fg 先恢复策略再调用原函数），解决只要断网或后台断网就必弹弹窗的问题；2.3.21 弹窗修复：彻底屏蔽 CommCenter 直发的「允许"XX"使用无线数据」——实测该弹窗由 CommCenter 直接给 SpringBoard 发请求经 +[SBUserNotificationCenter dispatchUserNotification:flags:replyPort:auditToken:] 创建，并不经过 2.3.19/2.3.20 hook 的启动弹窗评估器，所以仍会漏弹；现对面板里设为「断网」或「后台断网」的 App，识别消息里的 App 名解析出 bundle id 后，直接按实测格式回一条「不允许」报文给 CommCenter，弹窗不再出现，且系统数据策略与面板保持同源、解除断网后自动恢复；2.3.22 后台断网修复：iOS 16 已移除 FBSceneManager 的 _noteSceneMovedToBackground:/_noteSceneMovedToForeground:，旧 hook 静默失败、KVC identity.bundleIdentifier 也取不到 bundle id，且 SpringBoard 进程没有 CommCenter 的 data-allowed-write 权限（实测只有 spi/voice/phone 等）、即便 hook 生效也写不了系统数据策略，这就是「后台断网」一直没效果的根因；现改为在 App 自己进程内实现：监听 UIApplication 进后台/回前台通知，进后台时 shutdown 本进程所有指向远端的已建立连接并拒绝新建连接(connectx/connect/sendto/sendmsg)，回前台自动恢复放行，面板里显式设为「断网」的 App 仍照常拦截；2.3.23 断网根因修复：实测第三方 App 沙盒完全读不到面板配置（cfprefsd 隔离，NSUserDefaults/CFPreferences/直读 plist 三条路全失败）；2.3.24 修复注销后网络重置+新App自动授权WiFi蜂窝：SpringBoard启动10s后遍历面板配置重新应用系统蜂窝策略(NTM_applyAllPolicies)，新安装App面板未配置时默认允许WiFi+蜂窝不弹系统选择框，「后台断网」与进程级「断网」在 App 内一直读到默认值、从未真正生效——现由 SpringBoard（能读面板配置）把每个 App 的配置按 bundle id 转写到其容器 Library/ntm_config.plist 并广播更新，App 端读不到面板配置时改读该镜像（镜像优先、suite 兜底），配置变更约 0.3 秒内自动同步，SpringBoard 开机 10 秒后全量补写一次；同时补上面板「断网」按钮与「后台断网」全局标记保存后遗漏的配置变更广播，后台断网与断网拦截自此在 App 进程内真正生效；2.3.25 弹窗彻底修复+新App自动联网：①auditToken直提bundle id，不依赖中文App名解析，解决注销后「允许使用无线数据」弹窗仍漏弹的问题（旧版靠解析弹窗引号内App名匹配，「」《》等引号变体导致匹配失败）；②弹窗文本匹配扩展为无线数据/蜂窝数据/使用数据/访问数据四种中文变体，覆盖各iOS语言版本；③新安装App首次联网不再无网——SpringBoard启动时遍历未配置App写入系统策略缓存allow(WiFi+蜂窝)，同时拦截弹窗时即时写入策略，双重保障；④策略重应用延迟从10s缩至2s，缩小注销后策略空窗期；2.3.26 修复编译错误：libproc.h是macOS专用头文件iOS SDK未提供，改为手动声明proc_pidpath私有API；2.3.27 再次修复编译：移除sys/proc_info.h依赖，完全手动声明
- 2.3.30 iOS 16+系统级授权弹窗彻底拦截：①修复策略缓存写入API——旧版只尝试 init:withCellularPolicy:andWifiPolicy: 单一方法，iOS 16+ 上该 API 不存在导致策略写入静默失败，现尝试多种可能的 policiesFor/init/setPolicy 方法名并加诊断日志，定位失败原因；②iOS 16+ 无线数据权限弹窗不走通知系统 dispatchUserNotification（旧 API），走 SpringBoard 内部的 _UISystemAlertViewController / SBAuthorizationDialogController / _UIAlertControllerDialogViewController，新增这些类的 showWithCompletion: hook，统一检测"无线数据/蜂窝数据/使用数据/访问数据/无线局域网与蜂窝网络"关键词；③兜底 hook UIViewController presentViewController:animated:completion:，检测 UIAlertController 的 title+message+actions 文本，覆盖所有通过 present API 展示的网络授权弹窗；④新增 NTM_diagLog 诊断日志，所有 hook 触发和策略写入结果写入 NSUserDefaults，便于定位为什么弹窗仍漏出。
- 2.3.31 弹窗兜底彻底修复：2.3.30 的兜底 hook 用了错误 selector（presentViewControllerAnimated:completion: 缺第一个冒号），导致 UIViewController 兜底根本没装上，且只从 alert title 提取 App 名（该弹窗 title 为「错误」、权限文本在 message），无法解析 bundle id，新安装 App 仍会弹「允许使用无线数据」选择框；现修正 selector 为 presentViewController:animated:completion:，并从 title+message+actions 完整文本提取 App 名，新安装 App 联网自动写入 allow 策略并不弹窗。
- 2.3.32 弹窗拦截再加固：2.3.31 兜底 hook 虽已命中弹窗，但「中文 App 名 → bundle id」解析在部分 App（本地化名与弹窗名存在 NFC/NFKC 归一差异）上失败，仍回退到系统原生弹窗；现新增两道兜底——①规范化中文名（去空白+预组合）并兼容 displayName 后再匹配 LSApplicationWorkspace，②实在解析不到时用前台 App 的 bundle id 兜底（网络授权弹窗由前台 App 触发）；并新增源头拦截 SBAlertItemsController -_presentAlertItem:withPresenter:animated:，在 alert controller 构建前直接拿到 SBUserNotificationAlert、不再依赖 UIAlertController 类层级，命中网络授权关键词即写入 allow 策略并吞掉弹窗；所有分支均带 NTM_diagLog，可在面板诊断日志查看命中情况。
- 2.3.33 弹窗彻底修复（换思路）：2.3.31/2.3.32 在 UIAlertController / SBAlertItemsController 层面吞弹窗，实测会掐断 CommCenter 的 replyPort 回包、导致该 App 联网卡死，且「已配置就回退弹窗」逻辑让新 App 仍弹出；现改为唯一可靠处理点——hook SBUserNotificationCenter +dispatchUserNotification:flags:replyPort:auditToken:（弹窗源头，CommCenter 经此把请求发给 SpringBoard 并等待 replyPort 回包，正是 2.3.21 断网 App 成功压住弹窗的同一机制），命中网络授权关键词后：断网/后台断网 App 回「不允许」报文，非断网 App（含新安装未配置）回「允许」报文并写入系统蜂窝 allow 策略，弹窗在源头被消解、不再上屏，且不会卡联网；purepresentVC/presentAlertItem 降级为仅诊断记录（不可吞，避免卡死）；init 日志记录三道 hook 是否真正装上，便于定位漏拦。
- 2.3.34 修「不弹窗但没网」：2.3.33 源头拦截虽压住了弹窗，但非断网 App 没真正拿到「无线局域网与蜂窝网络」——根因是 dispatch 里 bundle id 四路兜底全失败、策略写入被 `if(bid.length && !NTM_isAppConfigured)` 跳过，只发了一条（且很可能没送达的）allow 回包，CommCenter 超时按拒绝处理 → 没网；现修正：①audit_token PID 偏移读错（旧代码用 t32[4]=at_asid 会话ID，应为 t32[3]=at_pid），auditToken 这条路现在能直接定位触发弹窗的 App 进程并取 bundle id；②前台 App 兜底扩充 SBMainWorkspace 等类与选择器；③dispatch 里无条件为非断网 App 写 allow 策略（不再被「已配置」跳过），并重构解析顺序为 auditToken→前台→文本提取，每步打 NTM_diagLog；④NTM_sendReply 记录 mach_msg 返回值 kr，便于确认回包是否真送达。
- 2.3.35 修「不弹窗但没网」（换对拦截点）：实测本机 iOS 16.6 网络授权弹窗根本不走 SBUserNotificationCenter +dispatchUserNotification:flags:replyPort:auditToken:（该 selector 在本机不存在，2.3.33/2.3.34 的源头 hook 是死代码、永不触发）；真正压弹窗的是 2.3.19 就装上的 SBApplicationLaunchAlertEvaluatorForNetworkBasedAlertItems -shouldShowLaunchAlertForApplication: 与 SBApplicationLaunchAlertService -showLaunchAlertOfType:forApplication:，这两道只「压弹窗」却从不「授权」，导致新 App 联网被卡（没网）。现改为：在这两道 hook 里，对面板未配置的新 App 直接调用 NTM_syncCellularSB(bid,0) 写系统蜂窝 allow 策略（wifi+流量允许）再 return，既压住弹窗又真正授权；断网/后台断网 App 仍压弹窗不授权。各分支均打 NTM_diagLog（launchEval ALLOW+write / launchShow ALLOW+write），可在面板诊断日志确认命中。
- 2.3.38 设置页改版（越狱源发布版）：①顶部「自定义」按钮改为「设置」入口，新设置页集中三个全局开关——隐藏网络弹窗（默认开，关=所有网络弹窗 hook 放行、恢复系统原生「允许XX使用无线数据」选择框；面板里断网/后台断网的 App 仍不弹窗）、保留首次安装弹窗（默认关，开=面板未配置的新装 App 首次打开时仍走系统原生流程弹选择框，允许/不允许由用户自己决定；开启时 SpringBoard 不再为未配置 App 预写 allow 策略，否则策略已允许系统不会再弹）、自动授权通知（抹除后免弹窗，从主页迁入设置页）；②设置页另保留「恢复自定义配置」按钮=原「自定义」按钮功能（撤销上次全部开启/关闭批量操作）；③所有开关改动即时经 configChanged 广播生效，无需重启。
- 2.3.37.1 设置页改版：①顶部原「自定义」按钮改为「设置」入口，新增设置页集中三个全局开关——隐藏网络弹窗（默认开，关=所有网络弹窗 hook 放行、恢复系统原生「允许XX使用无线数据」选择框；面板里断网/后台断网的 App 仍不弹窗）、保留首次安装弹窗（默认关，开=面板未配置的新装 App 首次打开时仍走系统原生流程弹选择框，允许/不允许由用户自己决定；开启时 SpringBoard 不再为未配置 App 预写 allow 策略，否则策略已允许系统不会再弹）、自动授权通知（抹除后免弹窗，从主页迁入设置页）；②设置页另保留「恢复自定义配置」按钮=原「自定义」按钮功能（撤销上次全部开启/关闭批量操作）；③所有开关改动即时经 configChanged 广播生效，无需重启。
-Name: 通知管理
-Author: yzdmm2024
-icon: https://huayuarc.github.io/icon/notifymanager.png
-
-Package: com.ntm.notifymanager
 Architecture: iphoneos-arm64e
 Version: 2.3.38
 Section: Tweaks
@@ -94333,43 +94204,6 @@ SHA512: 6542ee7d3c48ef816496b74bc9fa8e2d7de799df78e8d0bb340d94bfe9696c890c7f1c5a
 Description: Prevent overnight userspace reboots triggered by maintenanced daemon when iCloud backup occurs. This is a must have for users with nightly reboots.
 Name: System Memory Reset Fix
 Author: Pwn20wnd
-
-Package: com.pxcex.autoscroll
-Architecture: iphoneos-arm64e
-Version: 1.0
-Section: Tweaks
-Maintainer: pxcex
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate
-Conflicts: com.autoscroll.jb, com.wkk.autoscroll
-Filename: debs/com.pxcex.autoscroll-1.0-roothide.deb
-Size: 5240
-MD5sum: 2cc36d30d54ddea88f00220d626e705c
-SHA1: 540e20db6b6300e550d416cc6e5e0b1a38d93d5e
-SHA256: db33882e71c7a01579cc59c64997771e10093f57eeeee49040992350e197e7e7
-SHA512: f11535857f8d3c9ec548a2a34e2305c1c20d31d4ef9c9e810482d0f4357d393edf1764d88e8dd1f746919394ebe04656b1f353df971418a9d6b51c8297913bc1
-Description: 手指滑动自动滚动页面，直到再次触摸屏幕停止滚动，安装生效无设置项。
-Name: AutoScroll
-Author: pxcex
-icon: https://huayuarc.github.io/icon/autoscroll.jpg
-
-Package: com.pxcex.autoscroll
-Architecture: iphoneos-arm64
-Version: 1.0
-Section: Tweaks
-Maintainer: pxcex
-Depends: mobilesubstrate
-Conflicts: com.autoscroll.jb, com.wkk.autoscroll
-Filename: debs/com.pxcex.autoscroll-1.0-rootless.deb
-Size: 5364
-MD5sum: 5a0a89ed5785aef112dc554d4e30bbf6
-SHA1: c643d87165ae838ce4b3c30264c9ace41843ba61
-SHA256: a5ae4b8671f3b8f3cb73c9903fef92f521a4ea787fee97fe01b1d640705ef5b8
-SHA512: 8ecb0c2a217e454aa801dd13a4e625ba3f381b70d241028f877322da2db8856e11b06a2889970b983a83154bc46342a3b2bf49076738d22d3e3f8f358e7b4f09
-Description: 手指滑动自动滚动页面，直到再次触摸屏幕停止滚动，安装生效无设置项。
-Name: AutoScroll
-Author: pxcex
-icon: https://huayuarc.github.io/icon/autoscroll.jpg
 
 Package: com.qianuo.chatassist
 Architecture: iphoneos-arm64e
@@ -98865,41 +98699,6 @@ Name: A-Font
 Author: Baw Appie <pp121324@gmail.com>
 Icon: https://huayuarc.github.io/icon/A-Font.png
 
-Package: com.rweichler.eqe
-Architecture: iphoneos-arm64e
-Version: 2.2.24
-Section: Tweaks
-Maintainer: Reed Weichler
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, coreutils
-Filename: debs/com.rweichler.eqe-2.2.24-roothide.deb
-Size: 7912488
-MD5sum: 808ee9d66235358bc9e60a8e9403a28d
-SHA1: 8312b13d5cdaa81dc9423485086c686a71370ae8
-SHA256: 47948a678a49796dd335a17bbae33c91d5e2b7898405634957addc7b167c770b
-SHA512: f6a4771de6c93b39bf04c34917570c17f1fdc91f5b9622d598892126f7f3a3a171a20352d02cc1838850fc877bdc376371d7821e9c1d5a9eab9ffc0752c4e90c
-Description: 系统范围的参数均衡器 System-wide parametric equalizer
-Name: EQE 均衡器
-Author: Reed Weichler
-icon: https://huayuarc.github.io/icon/eqe.png
-
-Package: com.rweichler.eqe
-Architecture: iphoneos-arm64
-Version: 2.2.24
-Section: Tweaks
-Maintainer: Reed Weichler
-Depends: mobilesubstrate, coreutils
-Filename: debs/com.rweichler.eqe-2.2.24-rootless.deb
-Size: 7939144
-MD5sum: 71f23e593b6ad3bf155dec7e15221de5
-SHA1: dd78c90540ac0432f5aac771f5dcc2f96c97347c
-SHA256: 07501232b325a1c6e7827b0ff0c7b5cb7b30a4819b6c47ea48be0632d5887976
-SHA512: 346d47cf2e040af06b0f1bd0ffbe09744e74e8e634ee4b098cb34ac670b3fb94ecea5bb4676d55ed37251b712ae1bfc86ce6a544d38510f9d414b5d9937a0785
-Description: 系统范围的参数均衡器 System-wide parametric equalizer
-Name: EQE 均衡器
-Author: Reed Weichler
-icon: https://huayuarc.github.io/icon/eqe.png
-
 Package: com.ryannair05.cask3
 Architecture: iphoneos-arm64
 Version: 1.0.2
@@ -102679,24 +102478,6 @@ icon: https://sini921.github.io/repo/sileodepiction/icon/sileopink.png
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/autofillfix/js.json
 
 Package: com.sini.autoscroll15
-Architecture: iphoneos-arm64e
-Version: 1.0.0
-Section: Tweaks
-Maintainer: CyPwn
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate
-Filename: debs/com.sini.autoscroll15-1.0.0-roothide.deb
-Size: 5204
-MD5sum: e7147b4ed9488335766b3d9c968585f3
-SHA1: 39ea2d1bf4935f802e105bb2fb8634d6dc231afa
-SHA256: 354fc3ec4461f5668dcc7779e97395e021f9cb00cb182f9bb0be81ffe94aeaca
-SHA512: c4a734f6f5c16d24cfdb849892d0d7d67a233c34cb157f8857603a55feb5b420082f52a19d73982f6632f7a738183e298bf38cef4e605d4877e815d2cedbc005
-Description: 只需滑一下即可不停的一直滑，手终于可以闲下来去打了
-Name: AutoScroll
-Author: pxcex
-icon: https://sini921.github.io/repo/sileodepiction/icon/auto.png
-
-Package: com.sini.autoscroll15
 Architecture: iphoneos-arm64
 Version: 1.0.0
 Section: 越狱插件
@@ -104206,23 +103987,6 @@ Description: 破解版iOS系统清理工具，默认简体中文。
 Name: iCleaner Pro
 Author: Ivano Bilenchi
 icon: https://sini921.github.io/repo/sileodepiction/icon/icleanerpro.png
-
-Package: com.sini.iconfetch
-Architecture: iphoneos-arm64
-Version: 0.0.1
-Section: 插件依赖
-Maintainer: CyPwn
-Filename: debs/com.sini.iconfetch_0.0.1_iphoneos-arm64.deb
-Size: 8700
-MD5sum: 60f742b1148363c9b050676c4ea16ae4
-SHA1: e4dbf19280705f6cacd94a8378d47c18aa1a3ab4
-SHA256: 3258e0f0f6bd619853d26003d6a5d0b015aeb89459ac388ca4c7b1431cf7edc0
-SHA512: ea5589a8ed771c606f0d112cfaa73d52f2f43809f0d80442d4aaf5b73d17c4e3431a180d46e6549b51bea78fd9a8d60f17cc3f3794fcb029430633649f2bb482
-Description: CLI 工具，用于读取剪贴板上的捆绑包 ID 并下载匹配的应用程序图标。
-Name: iconfetch(rootless)
-Icon: https://sini921.github.io/repo/sileodepiction/icon/yilai.png
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/iconfetch/js.json
-Author: Korboy <korboybeats@gmail.com>
 
 Package: com.sini.iconfetch
 Architecture: iphoneos-arm64
@@ -138235,24 +137999,6 @@ Icon: https://repo.cypwn.xyz/packages/Spy2-Rootless/icon.png
 Name: Spy 2 （以眼还眼👀）
 Author: elias
 
-Package: tools.cydia.flex3
-Architecture: iphoneos-arm64
-Version: 3.0
-Section: Tweaks
-Maintainer: t4c
-Depends: mobilesubstrate, firmware (>=15.0)
-Filename: debs/tools.cydia.flex3-3.0-rootless.deb
-Size: 16709904
-MD5sum: 45fda5df76b3c814409d89ee517a757e
-SHA1: a38345c12dd9daf3c71aaa3ecaccdacea6d49ca0
-SHA256: 3e32956f7c1ef836bd91435ff95d77a3dc9b07a191562cb5e393e20618b842d2
-SHA512: 97603d08f742d74bafa565a983ba9b85f39e6e02863fd74ba8ee84073993c08e3df941a4d3ecbea7246616fead38a47ad1d6c8decd6f8b9f02f044fb5c3d4520
-Description: Develop your own tweaks and share them on the Flex Community Cloud
-Name: Flex 3 Beta98
-Author: John Coates
-sileodepiction: https://tools4cydia.co/repo/txt/Flex3.json
-icon: https://huayuarc.github.io/icon/Flex.jpg
-
 Package: tools4cydia.flexpatch.pro
 Architecture: iphoneos-arm64
 Version: 5.0.0-4+debug
@@ -143129,43 +142875,6 @@ Name: AppAegis 应用面容 ID
 Author: emp0ry
 icon: https://huayuarc.github.io/icon/appaegis.png
 
-Package: xyz.cypwn.apphide
-Architecture: iphoneos-arm64e
-Version: 1.0
-Section: Tweaks
-Maintainer: CyPwn
-Installed-Size: 788
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 16.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
-Filename: debs/xyz.cypwn.apphide-1.0-roothide.deb
-Size: 95400
-MD5sum: 622bc031b6658d386dae6e91e25766fd
-SHA1: 728720636602094be30a8e09713e962c0a1d2f87
-SHA256: b6292205fce15b937c744a2530916593f8d19f9d2a7eaa43fb449c507f4d0c3f
-SHA512: 3a07f8a58aa27144d1dd04b3fd57fae6e6ee88939c32044d9517208356aa07e37b18ae3a7ec8b836399b5f88ae32ad9a528a39108fe4e10864b26e7ae0744d5f
-Description: Completely hide and password-protect your apps.完全隐藏和密码保护您的应用程序。
-Name: AppHide
-Author: Jailbreak Tweaker
-icon: https://huayuarc.github.io/icon/AppHideHeaderIcon.png
-
-Package: xyz.cypwn.apphide
-Architecture: iphoneos-arm64
-Version: 1.0
-Section: Tweaks
-Maintainer: CyPwn
-Installed-Size: 788
-Depends: firmware (>= 16.0), firmware (<< 17.4), mobilesubstrate, preferenceloader
-Filename: debs/xyz.cypwn.apphide-1.0-rootless.deb
-Size: 97888
-MD5sum: 03a2e0cac854b9d55b41e35bc121b1a0
-SHA1: aca08dd7a4b439071e8a4f8d1661f19e495f5f87
-SHA256: 141061312cefce1f55d1dc2b433d5b670cda8a7f107e50fc346931b4517887c4
-SHA512: cbbd81daadcaaf3e1ecac6af68e8831615bbb38badef481f5931e6b22f42c3d8963f1da22b644033c510015dd87ac293e6e4789369528a9c304c4fb308043b87
-Description: Completely hide and password-protect your apps.完全隐藏和密码保护您的应用程序。
-Name: AppHide
-Author: Jailbreak Tweaker
-icon: https://huayuarc.github.io/icon/AppHideHeaderIcon.png
-
 Package: xyz.cypwn.backgrounderaction15
 Architecture: iphoneos-arm64e
 Version: 0.1.0-1
@@ -143316,131 +143025,6 @@ Icon: https://repo.cypwn.xyz/packages/camscanner-Rootless/icon.png
 Name: CamScanner
 Author: sopranox
 
-Package: xyz.cypwn.carbridge13
-Architecture: iphoneos-arm64e
-Version: 2.0.13
-Section: Tweaks
-Maintainer: CyPwn
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, firmware (>= 13.0), preferenceloader, com.opa334.altlist
-Filename: debs/xyz.cypwn.carbridge13-2.0.13-roothide.deb
-Size: 432148
-MD5sum: 25964b5221fcbf91deca97cf9016b5b6
-SHA1: 08b802504da980d027617f411665f1d0b2518f1d
-SHA256: 4dc4c256a58a88033eff4321cb7aeef2c44ba4c9fae6fb12fd09996796520b5c
-SHA512: 5f6cee5b404e1d402cf821aa253dbe59ccf09d8fb79fbb1a895a04d4cd1e9f633809a4de35def270ab427db693d84d6bb0d74fc5e558b15ff13c2125881616c5
-Description: Open any app in CarPlay! CarPlay
-Depiction: https://repo.cypwn.xyz/depiction/2847
-SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/2847
-Icon: https://repo.cypwn.xyz/packages/CarBridge-Rootless/icon.png
-Author: leftyfl1p
-Name: CarBridge
-
-Package: xyz.cypwn.carbridge13
-Architecture: iphoneos-arm64
-Version: 2.0.13
-Section: Tweaks
-Maintainer: CyPwn
-Depends: mobilesubstrate, firmware (>= 13.0), preferenceloader, com.opa334.altlist
-Filename: debs/xyz.cypwn.carbridge13-2.0.13-rootless.deb
-Size: 434880
-MD5sum: 48e4a97289b235c311f774759c66fe52
-SHA1: 509f20f5e8192a709e1742003401c7cfd264858c
-SHA256: b1516ef386d2417ff9e2ee9b5eb3fc9ad2c69d11f2502baa21dc0dc94c47e015
-SHA512: 2fd2e3f070d6e290f66fe10e2f5f5c83bd83794c9ef87e5c1778b25e2a4bb780762bf8a724a7dd8bd4c76c04e309daedc7052f93fd01c30149c90aba9fb76046
-Description: Open any app in CarPlay! CarPlay
-Depiction: https://repo.cypwn.xyz/depiction/2847
-SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/2847
-Icon: https://repo.cypwn.xyz/packages/CarBridge-Rootless/icon.png
-Author: leftyfl1p
-Name: CarBridge
-
-Package: xyz.cypwn.carbridge13
-Architecture: iphoneos-arm64e
-Version: 2.0.14
-Section: Tweaks
-Maintainer: CyPwn
-Installed-Size: 7344
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.opa334.altlist (>= 1.0.10)
-Conflicts: com.leftyfl1p.carplay, com.eason.carplay, com.eason.carplay.ios11, com.cortex.carplayenable
-Filename: debs/xyz.cypwn.carbridge13-2.0.14-roothide.deb
-Size: 431408
-MD5sum: e07d63faa85d97eb38c3e13834a0e9f6
-SHA1: 3de90d14851df8159222b55781820cdc02289c60
-SHA256: 02a3d2e6227ed17195ff74d1d52d540f375eeb68a2b98c19f375c2a09886add9
-SHA512: 50c114f1a222a3fd6436efc6b109a810de2833b7a3c70c01eddac80d34e94ee9887e225951d214ed0f3e1ca16bb84096139f35e6dae8849c993ff0decc5cde2b
-Description: Open any app in CarPlay!
-Depiction: https://repo.cypwn.xyz/depiction/2850
-SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/2850
-Icon: https://repo.cypwn.xyz/packages/CarBridge-Rootless/icon.png
-Name: CarBridge
-Author: leftyfl1p <carbridge@havoc.app>
-
-Package: xyz.cypwn.carbridge13
-Architecture: iphoneos-arm64
-Version: 2.0.14
-Section: Tweaks
-Maintainer: CyPwn
-Installed-Size: 7344
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.opa334.altlist (>= 1.0.10)
-Conflicts: com.leftyfl1p.carplay, com.eason.carplay, com.eason.carplay.ios11, com.cortex.carplayenable
-Filename: debs/xyz.cypwn.carbridge13-2.0.14-rootless.deb
-Size: 434132
-MD5sum: fb46cb6a050d450b730fae137b22020a
-SHA1: f669a534640fb02ec952e4c33712deec37f41de7
-SHA256: 60fa1892d163514be10d0a2b47b67f2614ec53f7beb5bf51c3908bcc7755b9d1
-SHA512: ca9bbd24800e32ffc12f915a9ec3b5c598ddab7db8b268ffe3ab15b6d632e1b6424d6121158298d62c6e933d6d7639436d5bb78d5ac72e651d2c71d294a5239d
-Description: Open any app in CarPlay!
-Depiction: https://repo.cypwn.xyz/depiction/2850
-SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/2850
-Icon: https://repo.cypwn.xyz/packages/CarBridge-Rootless/icon.png
-Name: CarBridge
-Author: leftyfl1p <carbridge@havoc.app>
-
-Package: xyz.cypwn.designer
-Architecture: iphoneos-arm64e
-Version: 1.5.5
-Section: Tweaks
-Maintainer: CyPwn
-Installed-Size: 20612
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, preferenceloader
-Conflicts:
-Filename: debs/xyz.cypwn.designer-1.5.5-roothide.deb
-Size: 7239248
-MD5sum: 6f2b27914e2521ac0fa9399d72f73457
-SHA1: 8c88d805be4332bc15322af121250b34859dbf31
-SHA256: 5f9aa664f06dcaf2d7035fc42e6693f0844493f73c546923899cd458c128bd4c
-SHA512: 5dd1abed64d8b22dbde2e3b7bbb1aa7440273e40842cce3bea8602733966538a37bf9ebb2f30a1b72c2f78896d3c71c819a31af9f7e816c8dbc0291d6223546f
-Description: Design layouts for lockscreen and homescreen 锁屏和主屏幕的设计布局
-Depiction: https://repo.cypwn.xyz/depiction/3393
-SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3393
-Icon: https://huayuarc.github.io/icon/designer.png
-Name: Designer
-Author: JunesiPhone <junesgraphics@gmail.com>
-
-Package: xyz.cypwn.designer
-Architecture: iphoneos-arm64
-Version: 1.5.5
-Section: Tweaks
-Maintainer: CyPwn
-Installed-Size: 20612
-Depends: mobilesubstrate, preferenceloader
-Conflicts:
-Filename: debs/xyz.cypwn.designer-1.5.5-rootless.deb
-Size: 12796092
-MD5sum: 4b6e6ca1df8d5bef21a3ffbe03a5bea0
-SHA1: 4bfddee84c3dc9d4f5cce237e7b7b167b0cdbbab
-SHA256: 8d1f969f825ee5d6084d21e9a67f501ac1e1affebdf7cdefc1f5be8d101880e9
-SHA512: 941b51517f679b428b63e78e687acb726b00ad7be9d93b90a239a6611560fc767f68e8c9fe2530a4b30014bf1bb845b03033e6926515b0f0d7f3b893690647c4
-Description: Design layouts for lockscreen and homescreen 锁屏和主屏幕的设计布局
-Depiction: https://repo.cypwn.xyz/depiction/3393
-SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3393
-Icon: https://huayuarc.github.io/icon/designer.png
-Name: Designer
-Author: JunesiPhone <junesgraphics@gmail.com>
-
 Package: xyz.cypwn.ersatz
 Architecture: iphoneos-arm64
 Version: 1.0.1
@@ -143473,41 +143057,6 @@ SHA512: ad2d8df35108d00b20b5765e56b66e640b0af2925ee948efe9a43ce0d5af87575245b898
 Description: Replace any text, system-wide! 替换系统任何文字
 Name: Ersatz
 Author: Skitty
-
-Package: xyz.cypwn.freeformgrid
-Architecture: iphoneos-arm64e
-Version: 1.0.4k
-Section: Tweaks
-Maintainer: CyPwn
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0), firmware (<< 18.0)
-Filename: debs/xyz.cypwn.freeformgrid-1.0.4k-roothide.deb
-Size: 60216
-MD5sum: 1ceb44019181e242e3767b60339eb031
-SHA1: 0bf96e6d0be3bdaea6a09634ba7fa58968cb3834
-SHA256: e4ff81194626e0525f060735905f494b455fa60497381ec244360a08294e16d0
-SHA512: 156f5371db5c91d3ef4c06fb3e9d4875a8c9b3aae1727cdecc74f6200fdf906e7ff0f8644dd30f696bc063917d142986bcd9480f4718e5f1891569dc88e4b4bf
-Description: Place Home Screen icons in any open grid position on rootless iOS 17 jailbreaks. Cracked by CBZ 在无根iOS 17越狱中，将主屏幕图标放在任何开放网格位置。
-Name: FreeformGrid
-Author: emp0ry
-icon: https://huayuarc.github.io/icon/FreeformGridIcon.png
-
-Package: xyz.cypwn.freeformgrid
-Architecture: iphoneos-arm64
-Version: 1.0.4k
-Section: Tweaks
-Maintainer: CyPwn
-Depends: mobilesubstrate, preferenceloader, firmware (>= 17.0), firmware (<< 18.0)
-Filename: debs/xyz.cypwn.freeformgrid-1.0.4k-rootless.deb
-Size: 61436
-MD5sum: e8d3f74bbd7011988bf09eb961970c15
-SHA1: 73e9d6eafb559903a4e045bec577fecb9c812e68
-SHA256: 6f6549127e5b12bf2e6ee98efdf27049bc546b73f9d381761785b2d507e74dde
-SHA512: 50b6d18f0d4970230aafea2377d22d5fc1a82ffeda1d08602300a93b25df4f60c7c61feade4b2bff833c6c39febe1fa0830f17aea6c7687d3eed21f30d89b10e
-Description: Place Home Screen icons in any open grid position on rootless iOS 17 jailbreaks. Cracked by CBZ 在无根iOS 17越狱中，将主屏幕图标放在任何开放网格位置。
-icon: https://huayuarc.github.io/icon/FreeformGridIcon.png
-Name: FreeformGrid
-Author: emp0ry
 
 Package: xyz.cypwn.fugap
 Architecture: iphoneos-arm64
@@ -143643,76 +143192,6 @@ Author: ichitaso
 Name: KillBackground13
 icon: https://huayuarc.github.io/icon/KillBackground.png
 
-Package: xyz.cypwn.lockglass17
-Architecture: iphoneos-arm64e
-Version: 1.3
-Section: Tweaks
-Maintainer: CyPwn
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 16.0), firmware (<= 18.7.1) | firmware (>= 26.0), firmware (<= 26.0.1), preferenceloader
-Filename: debs/xyz.cypwn.lockglass17-1.3-roothide.deb
-Size: 230160
-MD5sum: c707da90e581055ade8e211d802f5c7e
-SHA1: 9f717d37d78742146fdb48973690982b49affd19
-SHA256: 8e9ae5cff848daeb1248cdb2040402e0fa3c22f0ef7c25119dfbafcdd2b2ad6a
-SHA512: 17ba2e91a8d9407e43305d4dca061ca33af5f0fbe2ccf30de735ab464b3af4f239db2b8e97e3b854635e675e503fbb870a87d4bd3d3f72d9792492a0029063c2
-Description: Customize and change your Lock Screen.自定义和更改您的锁屏。
-icon: https://huayuarc.github.io/icon/lockglass17.png
-Name: LockGlass
-Author: Jailbreak Tweaker
-
-Package: xyz.cypwn.lockglass17
-Architecture: iphoneos-arm64
-Version: 1.3
-Section: Tweaks
-Maintainer: CyPwn
-Depends: firmware (>= 16.0), firmware (<= 18.7.1) | firmware (>= 26.0), firmware (<= 26.0.1), preferenceloader
-Filename: debs/xyz.cypwn.lockglass17-1.3-rootless.deb
-Size: 235816
-MD5sum: 4aab6217c3bcb9bfe4e4e2915f80b73e
-SHA1: 9178caad2d7fef61d272c98b7f8794609f8a9aa8
-SHA256: 8868253c126de77620216248da307c6d4bebbff5350936da9cb3c67bcd985d59
-SHA512: 7b3faabc97d7ec5d325e04f0adb53aef0781464cd1945b3f08695e8cc314614e2ae215ea7092ea18c9ad12085604a9906480bf558e40ac79c71db2ca0e58720a
-Description: Customize and change your Lock Screen.自定义和更改您的锁屏。
-icon: https://huayuarc.github.io/icon/lockglass17.png
-Name: LockGlass
-Author: Jailbreak Tweaker
-
-Package: xyz.cypwn.lockglass17
-Architecture: iphoneos-arm64e
-Version: 1.4
-Section: Tweaks
-Maintainer: CyPwn
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 16.0), firmware (<= 18.7.1) | firmware (>= 26.0), firmware (<= 26.0.1), preferenceloader
-Filename: debs/xyz.cypwn.lockglass17-1.4-roothide.deb
-Size: 1354160
-MD5sum: bb8fbe0246dc9e121aa8cd294823e5f3
-SHA1: 403c369c2a8db29dd019bcec7fc044ca4a224bb9
-SHA256: 28f7a3c2ea31ecc08862d02c1d3bbc2e6f21c27f4853f195677b2aa69fdf4eca
-SHA512: 979ee52ead24a42004baba70b785ad4fc26aeef0d76d432ae227cd2209af42061aca5957c94c3e62af627c95914bc179840c0178e8629be109f9da0967701836
-Description: Customize and change your Lock Screen.自定义和更改您的锁屏。
-icon: https://huayuarc.github.io/icon/lockglass17.png
-Name: LockGlass
-Author: Jailbreak Tweaker
-
-Package: xyz.cypwn.lockglass17
-Architecture: iphoneos-arm64
-Version: 1.4
-Section: Tweaks
-Maintainer: CyPwn
-Depends: firmware (>= 16.0), firmware (<= 18.7.1) | firmware (>= 26.0), firmware (<= 26.0.1), preferenceloader
-Filename: debs/xyz.cypwn.lockglass17-1.4-rootless.deb
-Size: 1354696
-MD5sum: 05fc772938f473413f2781ae0017eeb8
-SHA1: 24990c57ba96c06f90806b174f25720d6d9bf73c
-SHA256: 10b1470ceae46bbb10520dd70165ffdd66db1c606e3fc8df76f96fa3dd28bfb5
-SHA512: 562d60530310c11b73b2b3bc9239511b6314ad436a8aa61032dd94cb564c535615ba8513680b6be095000856daf68d4bcd74e3676ee2e27ea05ee17bb051987b
-Description: Customize and change your Lock Screen.自定义和更改您的锁屏。
-Name: LockGlass
-Author: Jailbreak Tweaker
-icon: https://huayuarc.github.io/icon/lockglass17.png
-
 Package: xyz.cypwn.minotaur
 Architecture: iphoneos-arm64
 Version: 1.2.1k
@@ -143842,61 +143321,6 @@ Description: iOS26风格解锁和锁定动画。（已支持 16 系统）
 Icon: https://repo.cypwn.xyz/packages/NovaUnlock-Rootless/icon.png
 Name: NovaUnlock
 Author: Sanderzen
-
-Package: xyz.cypwn.photoscore
-Architecture: iphoneos-arm64e
-Version: 1.1.0
-Section: Tweaks
-Maintainer: CyPwn
-Installed-Size: 1120
-Provides: com.zijian.photoscore
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.zijian.photoscore
-Replaces: com.zijian.photoscore
-Filename: debs/xyz.cypwn.photoscore-1.1.0-roothide.deb
-Size: 196992
-MD5sum: 379c729a2f9046b370a64b07d617115a
-SHA1: 3af826de66bc413ec64bb09373284a5a4f9a1f16
-SHA256: 016a20cb761829f876943681ae12dc2a650cda68cf7669419e17dc971c132e4b
-SHA512: 3168df7a22611a233fbed7beebb625bc9668a768fe1b561a8a5633bb4df1d67bc39a944457fe532fa224980b5e087ff027679038b4f3cb238af765784ace6ed9
-Description: 通过可定制的查看、导航、布局和相册工具增强 Apple Photos。
- * 主要特点
- * 隐藏“照片”底部栏，将全屏照片居中，按名称对相册进行排序，并在底部打开相册。
- * 仅在“照片”中强制深色外观，无需更改其他应用程序。
- * 使用原生缩略图、1-9列预设或具有可配置列和间距的自定义5-10级布局。
- * 显示、隐藏和重新排序搜索项目；在相册中显示或隐藏人物和地点。
- * 在iPad上自定义边栏目标和群组。
-Name: PhotosCore
-Author: zjer
-icon: https://huayuarc.github.io/icon/photoscore.png
-
-Package: xyz.cypwn.photoscore
-Architecture: iphoneos-arm64
-Version: 1.1.0
-Section: Tweaks
-Maintainer: CyPwn
-Installed-Size: 1120
-Provides: com.zijian.photoscore
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.zijian.photoscore
-Replaces: com.zijian.photoscore
-Filename: debs/xyz.cypwn.photoscore-1.1.0-rootless.deb
-Size: 201764
-MD5sum: 4b47197f664fe49a547ee68b19dc6e6f
-SHA1: 8d4e660648d6e98469df7fafda9fefdba4aa4c89
-SHA256: 0052cff6f6c8dc5e3bf710c8571229351bb9217bf6f03be9ca70954bfbdee01d
-SHA512: f5623d85fd0f4759eae18ef2b93eda9daba1e98bc7bd19bfd4f755967847c4db1f04127d54bcaa88810ee49b59aacf3685cdac920d759b075a2aab3671834f1c
-Description: 通过可定制的查看、导航、布局和相册工具增强 Apple Photos。
- * 主要特点
- * 隐藏“照片”底部栏，将全屏照片居中，按名称对相册进行排序，并在底部打开相册。
- * 仅在“照片”中强制深色外观，无需更改其他应用程序。
- * 使用原生缩略图、1-9列预设或具有可配置列和间距的自定义5-10级布局。
- * 显示、隐藏和重新排序搜索项目；在相册中显示或隐藏人物和地点。
- * 在iPad上自定义边栏目标和群组。
-Name: PhotosCore
-Author: zjer
-icon: https://huayuarc.github.io/icon/photoscore.png
 
 Package: xyz.cypwn.photoscore
 Architecture: iphoneos-arm64e
